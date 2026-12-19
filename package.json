@@ -1,0 +1,9 @@
+{
+  "name": "craft-and-candle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "متجر Craft & Candle",
+  "dependencies": {
+    "@netlify/blobs": ">=8.0.0"
+  }
+}
